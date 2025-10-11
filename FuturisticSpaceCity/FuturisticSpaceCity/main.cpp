@@ -1,13 +1,26 @@
+#define _USE_MATH_DEFINES
 #include <cmath>
 #include <cstdlib>
 #include <ctime>
 #include <sstream>
 #include <string>
 #include <algorithm>
-#define _USE_MATH_DEFINES
-#include <GL/glu.h>
-#include <GL/gl.h>
-#include <GL/glut.h>
+
+#ifdef _WIN32
+    #include <windows.h>
+    #include <GL/gl.h>
+    #include <GL/glu.h>
+    #include <GL/glut.h>
+#elif __APPLE__
+    #include <OpenGL/gl.h>
+    #include <OpenGL/glu.h>
+    #include <GLUT/glut.h>
+#else
+    #include <GL/gl.h>
+    #include <GL/glu.h>
+    #include <GL/glut.h>
+#endif
+
 int currentScene = 1; // 1: scene1, 2: scene2, 3: scene3, 4: scene4
 float commonTrainX = -1.5f;
 float commonTrainSpeed = 0.008f;
