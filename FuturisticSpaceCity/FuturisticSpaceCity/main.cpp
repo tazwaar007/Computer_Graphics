@@ -5,9 +5,9 @@
 #include <string>
 #include <algorithm>
 #define _USE_MATH_DEFINES
-#include <OpenGL/glu.h>
-#include <OpenGL/gl.h>
-#include <GLUT/glut.h>
+#include <GL/glu.h>
+#include <GL/gl.h>
+#include <GL/glut.h>
 int currentScene = 1; // 1: scene1, 2: scene2, 3: scene3, 4: scene4
 float commonTrainX = -1.5f;
 float commonTrainSpeed = 0.008f;
