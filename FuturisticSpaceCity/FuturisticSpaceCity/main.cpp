@@ -4567,16 +4567,7 @@ void mouse(int button, int state, int x, int y) {
         commonTrainSpeed += 0.002f;
     if (button == GLUT_RIGHT_BUTTON && state == GLUT_DOWN)
         commonTrainSpeed = (commonTrainSpeed > 0.002f) ? commonTrainSpeed - 0.002f : 0.002f;
-    // from scene2
-    if (state == GLUT_DOWN) {
-        if (button == GLUT_RIGHT_BUTTON) {
-            truckSpeed2[0] += 0.002f;
-            if (truckSpeed2[0] > 0.05f) truckSpeed2[0] = 0.05f;
-        } else if (button == GLUT_LEFT_BUTTON) {
-            truckSpeed2[0] -= 0.002f;
-            if (truckSpeed2[0] < 0.001f) truckSpeed2[0] = 0.001f;
-        }
-    }
+
     // from scene3
     if (state == GLUT_DOWN) {
         if (button == GLUT_LEFT_BUTTON) {
